@@ -14,11 +14,7 @@
 <img width="650" height="1408" alt="u" src="https://github.com/user-attachments/assets/aa6ee1de-66a6-464e-9268-c7177c9f77c0" />
 
 # circuit diagram
-<img width="1070" height="664" alt="subsystem 2" src="https://github.com/user-attachments/assets/e6d563ad-5e7b-4835-9d80-22d4e3dd3b98" />
-<img width="1078" height="708" alt="subsystem 3" src="https://github.com/user-attachments/assets/52ef15fe-7633-45ab-b478-ed772ea1cc70" />
-
-<img width="1600" height="1473" alt="subsystem 4" src="https://github.com/user-attachments/assets/7464bc5c-5dbb-4d68-9602-efe6c2f2364d" />
-<img width="1600" height="1460" alt="integrated circuit diagram" src="https://github.com/user-attachments/assets/928bf29e-437a-49f7-887c-4f15129ea390" />
+<img width="1141" height="661" alt="Screenshot 2026-11-25 100646" src="https://github.com/user-attachments/assets/3b8e63ab-3b29-40d7-96f8-6089ff5437af" />
 
 
 # FLOW CHART
