@@ -14,7 +14,8 @@
 <img width="650" height="1408" alt="u" src="https://github.com/user-attachments/assets/aa6ee1de-66a6-464e-9268-c7177c9f77c0" />
 
 # circuit diagram
-<img width="1141" height="661" alt="Screenshot 2026-11-25 100646" src="https://github.com/user-attachments/assets/3b8e63ab-3b29-40d7-96f8-6089ff5437af" />
+<img width="925" height="632" alt="integrated circuit2" src="https://github.com/user-attachments/assets/a373e383-2ebe-41dd-b895-650eea71c66c" />
+
 
 
 # FLOW CHART
