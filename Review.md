@@ -1,5 +1,7 @@
 # component diagram
-<img width="1519" height="960" alt="WhatsApp Image 2026-11-13 at 9 34 27 AM" src="https://github.com/user-attachments/assets/78c852b4-b0ab-47bb-ba32-1a5a7952681a" />
+<img width="577" height="785" alt="image" src="https://github.com/user-attachments/assets/33de44d3-8fc3-4bae-ac90-94305b16c316" />
+<img width="502" height="757" alt="image" src="https://github.com/user-attachments/assets/5b6befbb-5053-4a38-bfa0-946907fb5109" />
+
 <img width="1482" height="929" alt="WhatsApp Image 2026-11-13 at 9 34 49 AM" src="https://github.com/user-attachments/assets/01abac7e-192c-413a-a093-125d8a337d41" />
 <img width="952" height="1508" alt="WhatsApp Image 2026-11-13 at 9 35 32 AM" src="https://github.com/user-attachments/assets/8fcb9583-7a7f-44d5-8b34-ef461b1ae621" />
 
